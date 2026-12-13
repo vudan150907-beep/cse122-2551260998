@@ -6,5 +6,5 @@ Bài thực hành số `01` (`ex01`) thuộc môn **CSE122**, trình bày bài t
 ## Installation
 1. Clone repository về máy và chuyển tới thư mục bài làm:
    ```bash
-   git clone <[url-repository-cua-ban](https://github.com/vudan150907-beep/cse122-2551260998.git)>
+   git clone <https://github.com/vudan150907-beep/cse122-2551260998.git>
    cd cse122-<2551260998>/ex01
