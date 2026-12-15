@@ -1,0 +1,103 @@
+:root {
+  --bg-page: #eef2f6;
+  --card-bg: #f1f5f9;
+  --led-bg: #000000;
+  --greeting-bg: #ffffff;
+  --greeting-color: #c62828;
+  --card-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --card-bg: #1e293b;
+    --led-bg: #000000;
+    --greeting-bg: #0f172a;
+    --greeting-color: #f87171;
+    --card-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
+}
+
+.clock-page {
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock-card {
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+  background-color: var(--card-bg);
+  border-radius: 14px;
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.led-screen {
+  background-color: var(--led-bg);
+  border-radius: 16px;
+  padding: 22px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.led-screen img {
+  display: block;
+  width: 44px;
+  height: 68px;
+  object-fit: contain;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.led-screen img.colon {
+  width: 18px;
+  height: 68px;
+}
+
+.greeting-box {
+  margin: 0;
+  padding: 18px 20px;
+  background-color: var(--greeting-bg);
+  color: var(--greeting-color);
+  border-radius: 14px;
+  text-align: center;
+  font-size: clamp(28px, 6vw, 44px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@media (max-width: 460px) {
+  .led-screen {
+    padding: 16px 10px;
+    gap: 4px;
+  }
+
+  .led-screen img {
+    width: 30px;
+    height: 48px;
+  }
+
+  .led-screen img.colon {
+    width: 12px;
+    height: 48px;
+  }
+}
