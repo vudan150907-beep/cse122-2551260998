@@ -1,33 +1,29 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Đồng hồ số điện tử thời gian thực hh:mm:ss và lời chào theo giờ hệ thống">
-  <title>Đồng hồ số điện tử thời gian thực</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đồng hồ số điện tử cập nhật thời gian thực">
+    <title>Đồng hồ điện tử</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-  <main class="clock-page">
-    <section class="clock-card" aria-label="Đồng hồ điện tử thời gian thực">
-      <div class="led-screen" id="clock-display" role="timer" aria-live="off">
-        <img id="h-tens" src="images/00.gif" alt="0" width="44" height="68">
-        <img id="h-ones" src="images/00.gif" alt="0" width="44" height="68">
-        <img class="colon" id="colon-1" src="images/haicham.gif" alt=":" width="18" height="68">
-        <img id="m-tens" src="images/00.gif" alt="0" width="44" height="68">
-        <img id="m-ones" src="images/00.gif" alt="0" width="44" height="68">
-        <img class="colon" id="colon-2" src="images/haicham.gif" alt=":" width="18" height="68">
-        <img id="s-tens" src="images/00.gif" alt="0" width="44" height="68">
-        <img id="s-ones" src="images/00.gif" alt="0" width="44" height="68">
-      </div>
-
-      <p class="greeting-box" id="greeting">Chào buổi sáng</p>
-    </section>
-  </main>
-
-  <script src="js/script.js"></script>
+    <main class="khung-dong-ho">
+        <h1>Đồng hồ điện tử</h1>
+        <section class="dong-ho" aria-label="Thời gian hiện tại">
+            <img class="chu-so" id="gio-chuc" src="images/00.gif" alt="0">
+            <img class="chu-so" id="gio-don-vi" src="images/00.gif" alt="0">
+            <img class="dau-hai-cham" src="images/haicham.gif" alt=":">
+            <img class="chu-so" id="phut-chuc" src="images/00.gif" alt="0">
+            <img class="chu-so" id="phut-don-vi" src="images/00.gif" alt="0">
+            <img class="dau-hai-cham" src="images/haicham.gif" alt=":">
+            <img class="chu-so" id="giay-chuc" src="images/00.gif" alt="0">
+            <img class="chu-so" id="giay-don-vi" src="images/00.gif" alt="0">
+        </section>
+        <div class="greeting-box">
+            <p id="loi-chao" class="loi-chao" aria-live="polite"></p>
+        </div>
+    </main>
 </body>
 </html>
