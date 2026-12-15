@@ -28,7 +28,7 @@ Open `index.html` in Chrome or Edge. No dependency, no build step, works offline
 
 ## Screenshot
 
-![ex02 result](images/ket-qua.png)
+![ex02 result](https://raw.githubusercontent.com/hoanviet20112007-png/CSE122-2551261030/main/ex02/images/ket-qua.png)
 
 *Figure: ex02 rendered in Chrome at a desktop window width.*
 
