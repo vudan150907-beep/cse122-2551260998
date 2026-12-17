@@ -13,7 +13,7 @@ A real-time 7-segment LED digital clock (`hh:mm:ss`) rendered as a centered `520
 ## Installation & Run
 
 ```bash
-git clone https://github.com/hoanviet20112007-png/CSE122-2551261030.git
+git clone https://github.com/vudan150907-beep/cse122-2551260998.git
 cd cse122-2551260998/ex13
 ```
 
