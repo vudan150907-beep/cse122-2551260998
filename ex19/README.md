@@ -33,7 +33,3 @@ Figure: `ex19` rendered in Chrome at a desktop window width.
 * Student ID: 2551260998
 * Course: CSE122 — Fundamental Web Application Development
 * GitHub: https://github.com/vudan150907-beep
-
-```
-
-```
