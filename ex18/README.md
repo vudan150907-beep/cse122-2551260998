@@ -10,23 +10,24 @@ A two-column editorial page ("Bông điên điển – Món ngon mùa nước n�
 ```bash
 git clone [https://github.com/vudan150907-beep/cse122-2551260998.git](https://github.com/vudan150907-beep/cse122-2551260998.git)
 cd cse122-2551260998/ex18
-Open index.html in Chrome or Edge. No dependency, no build step, works offline.
 
-Usage
-Load the page — the two-line #E65100 heading, 2-column article, and "Hương vị miền Nam" box render in place.
+```
 
-Check the first paragraph drop cap (3rem, #E65100) and confirm the second paragraph stays normal.
+Open `index.html` in Chrome or Edge. No dependency, no build step, works offline.
 
-Inspect the <ul> inside <aside> (Bánh tráng Mỹ Lồng, bánh phồng Sơn Đốc; Dồi lươn rim nước cốt dừa; Bún mắm; Bún nước lèo Sóc Trăng; Nem lai Vung; Cốm dẹp; Bưởi Tân Triều) laid out in 2 columns.
+## Usage
 
-Screenshot
-Figure: ex18 rendered in Chrome at a desktop window width.
+1. Load the page — the two-line `#E65100` heading, 2-column article, and "Hương vị miền Nam" box render in place.
+2. Check the first paragraph drop cap (`3rem`, `#E65100`) and confirm the second paragraph stays normal.
+3. Inspect the `<ul>` inside `<aside>` (Bánh tráng Mỹ Lồng, bánh phồng Sơn Đốc; Dồi lươn rim nước cốt dừa; Bún mắm; Bún nước lèo Sóc Trăng; Nem lai Vung; Cốm dẹp; Bưởi Tân Triều) laid out in 2 columns.
 
-Author & Contact
-Name: Vũ Thế Đan
+## Screenshot
 
-Student ID: 2551260998
+Figure: `ex18` rendered in Chrome at a desktop window width.
 
-Course: CSE122 — Fundamental Web Application Development
+## Author & Contact
 
-GitHub: https://github.com/vudan150907-beep
+* Name: Vũ Thế Đan
+* Student ID: 2551260998
+* Course: CSE122 — Fundamental Web Application Development
+* GitHub: https://github.com/vudan150907-beep
