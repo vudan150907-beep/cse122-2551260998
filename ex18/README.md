@@ -22,6 +22,8 @@ Open `index.html` in Chrome or Edge. No dependency, no build step, works offline
 3. Inspect the `<ul>` inside `<aside>` (Bánh tráng Mỹ Lồng, bánh phồng Sơn Đốc; Dồi lươn rim nước cốt dừa; Bún mắm; Bún nước lèo Sóc Trăng; Nem lai Vung; Cốm dẹp; Bưởi Tân Triều) laid out in 2 columns.
 
 ## Screenshot
+<img width="1165" height="687" alt="image" src="https://github.com/user-attachments/assets/d327e08e-249f-48c5-ac7c-3502353bd5ce" />
+
 
 Figure: `ex18` rendered in Chrome at a desktop window width.
 
